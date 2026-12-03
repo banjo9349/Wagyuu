@@ -1,0 +1,7 @@
+{
+  "appId": "com.beefcuts.master",
+  "appName": "Beef Cuts 3D",
+  "webDir": "www",
+  "backgroundColor": "#0b0d11",
+  "server": { "androidScheme": "https" }
+}
